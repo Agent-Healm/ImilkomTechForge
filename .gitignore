@@ -1,0 +1,79 @@
+# =====================================
+# Unity generated .gitignore template
+# =====================================
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Unity meta files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# Avoid committing packages from the local cache
+/[Uu]ser[Ss]ettings/
+
+# Asset Store files
+/[Aa]sset[Ss]tore/
+
+# Auto-generated JetBrains Rider plugin
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio cache
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# IDE-specific
+.vscode/
+*.tmp
+*.svd
+
+# Crash reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.exe
+*.app
+*.ipa
+*.xcodeproj
+*.xcworkspace
+
+# Unity Collaborate
+/[Cc]ollab/
+
+# Rider
+.idea/
+
+# Addressables
+/[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin
+/[Aa]ssets/[Aa]ddressableAssetsData/*/*.loc
+
+# Plastic SCM
+.plastic/
+
+# Burst compiler
+[Bb]urstCache/
+
+# Shader Cache
+/[Aa]sset[Ss]haderCache/
+
+# Visual Scripting
+/[Vv]isual[Ss]cripting/
+
+# Cache
+/[Cc]ache/
